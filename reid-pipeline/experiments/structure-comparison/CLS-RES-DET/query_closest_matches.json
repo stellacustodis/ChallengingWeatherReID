@@ -1,0 +1,41 @@
+[
+    {
+        "image": "0033_1.jpg",
+        "query_video": "5",
+        "query_center": [
+            931.60986328125,
+            284.90816497802734
+        ],
+        "closest_class": "d",
+        "min_distance": 0.5973072096798556,
+        "gt_video": "6",
+        "gt_image": "0033_1.jpg",
+        "weather": "rain"
+    },
+    {
+        "image": "0033_2.jpg",
+        "query_video": "5",
+        "query_center": [
+            977.5966186523438,
+            279.02806091308594
+        ],
+        "closest_class": "c",
+        "min_distance": 0.7448731231830074,
+        "gt_video": "6",
+        "gt_image": "0033_2.jpg",
+        "weather": "rain"
+    },
+    {
+        "image": "0033_3.jpg",
+        "query_video": "5",
+        "query_center": [
+            1077.24658203125,
+            738.1461791992188
+        ],
+        "closest_class": "g",
+        "min_distance": 0.25222421448589327,
+        "gt_video": "6",
+        "gt_image": "0033_3.jpg",
+        "weather": "rain"
+    }
+]

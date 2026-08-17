@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# 가중치·데이터셋은 저장소에 포함하지 않는다 (README 5.2절의 clone 절차 참조)
+*.pth
+*.pt
+*.pkl
+/models/

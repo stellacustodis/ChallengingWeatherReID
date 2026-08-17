@@ -1,0 +1,290 @@
+[
+    {
+        "subfolder": "3",
+        "query_name": "0033_3",
+        "gallery_image": "0031_3.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_3",
+        "gallery_image": "0015_1.jpg",
+        "gallery_closest_class": "f",
+        "query_closest_class": "c",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_3",
+        "gallery_image": "0033_2.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_1",
+        "gallery_image": "0033_3.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "d",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_1",
+        "gallery_image": "0015_2.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_1",
+        "gallery_image": "0035_1.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "d",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_2",
+        "gallery_image": "0038_2.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_2",
+        "gallery_image": "0036_2.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "3",
+        "query_name": "0033_2",
+        "gallery_image": "0035_3.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_3",
+        "gallery_image": "0015_2.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_3",
+        "gallery_image": "0004_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "c",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_3",
+        "gallery_image": "0007_1.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "c",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_1",
+        "gallery_image": "0007_1.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_1",
+        "gallery_image": "0010_1.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_1",
+        "gallery_image": "0005_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_2",
+        "gallery_image": "0007_1.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_2",
+        "gallery_image": "0014_1.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "2",
+        "query_name": "0033_2",
+        "gallery_image": "0009_1.jpg",
+        "gallery_closest_class": "b",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_3",
+        "gallery_image": "0033_3.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "c",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_3",
+        "gallery_image": "0033_2.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_3",
+        "gallery_image": "0006_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "c",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_1",
+        "gallery_image": "0033_3.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "d",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_1",
+        "gallery_image": "0034_1.jpg",
+        "gallery_closest_class": "d",
+        "query_closest_class": "d",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_1",
+        "gallery_image": "0006_2.jpg",
+        "gallery_closest_class": "e",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_2",
+        "gallery_image": "0033_1.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_2",
+        "gallery_image": "0030_1.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "4",
+        "query_name": "0033_2",
+        "gallery_image": "0032_1.jpg",
+        "gallery_closest_class": "g",
+        "query_closest_class": "g",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_3",
+        "gallery_image": "0018_2.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_3",
+        "gallery_image": "0019_1.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_3",
+        "gallery_image": "0017_2.jpg",
+        "gallery_closest_class": "c",
+        "query_closest_class": "c",
+        "match_result": "MATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_1",
+        "gallery_image": "0003_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_1",
+        "gallery_image": "0004_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_1",
+        "gallery_image": "0005_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "d",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_2",
+        "gallery_image": "0002_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_2",
+        "gallery_image": "0004_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    },
+    {
+        "subfolder": "1",
+        "query_name": "0033_2",
+        "gallery_image": "0003_1.jpg",
+        "gallery_closest_class": "a",
+        "query_closest_class": "g",
+        "match_result": "MISMATCH"
+    }
+]
